@@ -4,7 +4,7 @@
 ## 계산량
 ### O(N<sup>3</sup>): 3중 for 문. N이 작을 때 가능.
 ## 코드
-'''
+~~~
 INF = int(1e9) # 무한을 의미하는 값으로 10억을 설정
 
 # 노드의 개수 및 간선의 개수를 입력받기
@@ -41,6 +41,8 @@ for a in range(1, n + 1):
         else:
             print(graph[a][b], end=" ")
     print()
-'''
+~~~
 ## 문제
 ### [백준 11404 플로이드](https://www.acmicpc.net/problem/11404)
+## 참고 자료
+### [블로그](https://freedeveloper.tistory.com/385)
